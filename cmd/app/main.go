@@ -56,6 +56,6 @@ func checkAndNotify(client *library.Client, target Target) {
 	}
 
 	if count == 0 {
-		fmt.Printf("%s층 케럴 없음\n", target.FloorName)
+		fmt.Printf("%s 케럴 없음\n", target.FloorName)
 	}
 }
